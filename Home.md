@@ -1,0 +1,40 @@
+# Configuration examples
+
+## Xiaomi temperature sensors
+    sensor:
+      - platform: zigate
+        name: 'LivingRoom Sensor'
+        address: a1b201
+        default_state: temperature
+        default_unit: '°C'
+
+      - platform: template
+        sensors:
+          pressure1:
+            friendly_name: 'LivingRoom Atmospheric Pressure'
+            unit_of_measurement: 'mb'
+            value_template: '{{ states.sensor.livingroom_sensor.attributes.pressure }}'
+
+## Xiaomi presence detectors
+    switch:
+        - platform: zigate
+          name: 'my_xiaomi_presence_sensor'
+          address: aaaa01
+          default_state: 'event'
+          type: 'momentary'
+
+## Xioami door sensors
+    switch:
+        - platform: zigate
+          name: 'Main Door'
+          address: bbbb01
+          default_state: 'state'
+          inverted: 'yes'
+
+## Light
+    light:
+      - platform: zigate
+        name: 'Light'
+        address: 6e8e01
+        light_type: 'dual-white'
+        default_state: 'event'
