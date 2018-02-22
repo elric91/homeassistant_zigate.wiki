@@ -54,3 +54,16 @@ Example automation for detection
         address: 6e8e01
         light_type: 'dual-white'
         default_state: 'event'
+
+## Osram plug
+
+    switch:
+      - platform: zigate
+        name: 'Switch01'
+        address: b01701
+
+related automation
+
+     action:
+      - service: switch.toggle
+        entity_id: switch.Switch01
