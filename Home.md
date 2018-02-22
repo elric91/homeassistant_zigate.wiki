@@ -18,12 +18,28 @@
 ## Xiaomi presence detectors
     switch:
         - platform: zigate
-          name: 'my_xiaomi_presence_sensor'
+          name: 'presence_sensor'
           address: aaaa01
           default_state: 'event'
           type: 'momentary'
 
-## Xioami door sensors
+Example automation for detection
+
+    - action:
+      - data:
+          message: automation title
+        service: notify.notify
+      alias: automation alias
+      condition: []
+      id: 'xxxxxx'
+      trigger:
+      - entity_id: switch.presence_sensor
+        from: 'off'
+        platform: state
+        to: 'on'
+
+
+## Xiaomi door sensors
     switch:
         - platform: zigate
           name: 'Main Door'
