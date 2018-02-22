@@ -1,5 +1,3 @@
-# Configuration examples
-
 ## Xiaomi temperature sensors
     sensor:
       - platform: zigate
