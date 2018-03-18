@@ -45,6 +45,15 @@ Example automation for detection
           default_state: 'state'
           inverted: 'yes'
 
+
+## Xiaomi smart switch
+    switch:
+      - platform: zigate
+        name: 'Switch01'
+        address: b01701
+
+
+
 ## Light
     light:
       - platform: zigate
@@ -52,12 +61,6 @@ Example automation for detection
         address: 6e8e01
         light_type: 'dual-white'
         default_state: 'event'
-
-## Xiaomi smart switch
-  switch:
-    - platform: zigate
-      name: 'Switch01'
-      address: b01701
 
 
 
