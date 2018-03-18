@@ -53,6 +53,14 @@ Example automation for detection
         light_type: 'dual-white'
         default_state: 'event'
 
+## Xiaomi smart switch
+  switch:
+    - platform: zigate
+      name: 'Switch01'
+      address: b01701
+
+
+
 ## Osram plug
 
     switch:
