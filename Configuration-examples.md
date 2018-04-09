@@ -4,7 +4,7 @@ Please note that it is safer to put all address  between double-quote to avoid p
     sensor:
       - platform: zigate
         name: 'LivingRoom Sensor'
-        address: a1b201
+        address: "a1b201"
         default_state: temperature
         default_unit: '°C'
 
@@ -19,7 +19,7 @@ Please note that it is safer to put all address  between double-quote to avoid p
     switch:
         - platform: zigate
           name: 'presence_sensor'
-          address: aaaa01
+          address: "aaaa01"
           default_state: 'event'
           type: 'momentary'
 
@@ -43,7 +43,7 @@ Example automation for detection
     switch:
         - platform: zigate
           name: 'Main Door'
-          address: bbbb01
+          address: "bbbb01"
           default_state: 'state'
           inverted: 'yes'
 
@@ -52,7 +52,7 @@ Example automation for detection
     switch:
       - platform: zigate
         name: 'Switch01'
-        address: b01701
+        address: "b01701"
 
 ## Xiaomi Aqara push button (only single click supported)
     switch:
@@ -67,7 +67,7 @@ Example automation for detection
     light:
       - platform: zigate
         name: 'Light'
-        address: 6e8e01
+        address: "6e8e01"
         light_type: 'dual-white'
         default_state: 'event'
 
@@ -78,7 +78,7 @@ Example automation for detection
     switch:
       - platform: zigate
         name: 'Switch01'
-        address: b01701
+        address: "b01701"
 
 related automation
 
