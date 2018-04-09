@@ -52,7 +52,14 @@ Example automation for detection
         name: 'Switch01'
         address: b01701
 
-
+## Xiaomi Aqara push button (only single click supported)
+    switch:
+      - platform: zigate
+        name: 'Switch01'
+        address: "f5c901"
+        autotoggle_delay: 2
+        default_state: 'state'
+        type: 'toggle'
 
 ## Light
     light:
