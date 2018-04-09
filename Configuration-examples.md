@@ -1,3 +1,5 @@
+Please note that it is safer to put all address  between double-quote to avoid problem with numerical only device addresses.
+
 ## Xiaomi temperature sensors
     sensor:
       - platform: zigate
